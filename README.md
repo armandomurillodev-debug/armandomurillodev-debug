@@ -16,6 +16,10 @@ The projects here are tools I wish I'd had on those jobs.
 **Personalized bulk email through Microsoft Graph, with no SMTP and no mailbox passwords.** Sends from a CSV and a Jinja2 template using an Entra ID app registration. Handles throttling and retries, resumes after interruptions, and the docs show how to scope the send permission to a single mailbox.
 `Python` `Microsoft Graph` `MSAL` `Entra ID` `Exchange Online` `pytest`
 
+### [podwhy](https://github.com/armandomurillodev-debug/podwhy)
+**Ask a Kubernetes cluster why a pod is failing, and get the answer in plain language with the evidence and a fix.** One read-only pass over the pod, its events, logs, node, volumes and config catches image pull errors, OOMKills, crash loops, missing ConfigMaps and Secrets, failing probes and scheduling problems. CI deploys ten deliberately broken workloads to a kind cluster and fails if podwhy names the wrong cause.
+`Python` `Kubernetes` `kind` `pytest` `GitHub Actions`
+
 ## 🧰 What I work with
 
 - **Languages:** Python, Bash, SQL, JavaScript/TypeScript, PowerShell
